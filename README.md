@@ -4,7 +4,7 @@
 
 <br><br>
 
-<img src="./assets/hero-crest.svg" width="100%" alt="Gedela R S Anudeep — In Umbra et Ferro" />
+<img src="./assets/knight-banner.svg" width="100%" alt="Gedela R S Anudeep — In Umbra et Ferro" />
 
 <br>
 
