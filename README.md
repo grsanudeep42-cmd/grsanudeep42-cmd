@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./banner.gif" width="100%" alt="Gedela R S Anudeep — Vigilant Knight Banner" />
+<img src="./banner.gif" width="72%" alt="Gedela R S Anudeep — Vigilant Knight Banner" />
 
-<br><br>
+<br>
 
 <img src="./assets/knight-crest.svg" width="100%" alt="Gedela R S Anudeep — In Umbra et Ferro" />
 
