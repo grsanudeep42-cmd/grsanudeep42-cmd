@@ -1,0 +1,61 @@
+<svg width="860" height="184" viewBox="0 0 860 184" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="crimson-aura" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#9a081d" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#410d19" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#08080a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rule-left" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#26262e" stop-opacity="0"/>
+      <stop offset="65%" stop-color="#9a081d" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#d70c2a"/>
+    </linearGradient>
+    <linearGradient id="rule-right" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d70c2a"/>
+      <stop offset="35%" stop-color="#9a081d" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#26262e" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base Obsidian Card -->
+  <rect x="1" y="1" width="858" height="182" rx="10" fill="#08080a" stroke="#26262e" stroke-width="1"/>
+  <rect x="2" y="2" width="856" height="180" rx="9" fill="url(#crimson-aura)"/>
+
+  <!-- Corner Brackets -->
+  <path d="M18 1H1V18" stroke="#d70c2a" stroke-width="1.8"/>
+  <path d="M842 1H859V18" stroke="#d70c2a" stroke-width="1.8"/>
+  <path d="M18 183H1V166" stroke="#9a081d" stroke-width="1.8"/>
+  <path d="M842 183H859V166" stroke="#9a081d" stroke-width="1.8"/>
+
+  <!-- Subtle Framing Lines -->
+  <line x1="28" y1="20" x2="832" y2="20" stroke="#18181f" stroke-width="1"/>
+  <line x1="28" y1="164" x2="832" y2="164" stroke="#18181f" stroke-width="1"/>
+
+  <!-- Top Heraldic Crowned Visor Crest -->
+  <g transform="translate(430, 42) scale(1.18)">
+    <path d="M-24 12 L0 -26 L24 12 L0 21 Z" fill="#690b1c" opacity="0.6"/>
+    <path d="M-16 -6 L-19 -18 L-10 -11 L-5 -22 L0 -12 L5 -22 L10 -11 L19 -18 L16 -6 Z" fill="#e4e4ea" stroke="#08080a" stroke-width="0.6"/>
+    <path d="M-15 -4 L15 -4 L12 10 L0 20 L-12 10 Z" fill="#121216" stroke="#d4d4dc" stroke-width="1.4"/>
+    <line x1="0" y1="-4" x2="0" y2="19" stroke="#8a8a96" stroke-width="1"/>
+    <path d="M-11 2 L-2 5.5 L-3 7.5 L-10 4.5 Z" fill="#d70c2a"/>
+    <path d="M11 2 L2 5.5 L3 7.5 L10 4.5 Z" fill="#d70c2a"/>
+  </g>
+
+  <!-- Flanking Ornamental Rules -->
+  <line x1="60" y1="45" x2="380" y2="45" stroke="url(#rule-left)" stroke-width="1.4"/>
+  <line x1="480" y1="45" x2="800" y2="45" stroke="url(#rule-right)" stroke-width="1.4"/>
+  <polygon points="384,45 389,40 394,45 389,50" fill="#d70c2a"/>
+  <polygon points="466,45 471,40 476,45 471,50" fill="#d70c2a"/>
+
+  <!-- Main Nameplate -->
+  <text x="430" y="99" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" letter-spacing="2">GEDELA R S ANUDEEP</text>
+
+  <!-- Role Subtitle -->
+  <text x="430" y="126" text-anchor="middle" fill="#b8b8c4" font-family="DejaVu Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" letter-spacing="1.2">AI SYSTEMS BUILDER  ·  CYBER SECURITY  ·  FULL-STACK ENGINEER</text>
+
+  <!-- Bottom Motto Pill -->
+  <rect x="235" y="142" width="390" height="25" rx="12.5" fill="#101014" stroke="#9a081d" stroke-width="1.1"/>
+  <polygon points="254,154.5 258,150.5 262,154.5 258,158.5" fill="#d70c2a"/>
+  <polygon points="598,154.5 602,150.5 606,154.5 602,158.5" fill="#d70c2a"/>
+  <text x="430" y="158.5" text-anchor="middle" fill="#e4e4ea" font-family="DejaVu Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="bold" letter-spacing="0.8">IN UMBRA ET FERRO  ·  @grsanudeep42-cmd</text>
+</svg>

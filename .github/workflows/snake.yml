@@ -17,8 +17,8 @@ jobs:
         with:
           github_user_name: grsanudeep42-cmd
           outputs: |
-            dist/github-snake.svg?color_snake=#aaaaaa&color_dots=#161b22,#333333,#555555,#888888,#cccccc
-            dist/github-snake-dark.svg?color_snake=#ffffff&color_dots=#161b22,#222222,#444444,#777777,#aaaaaa
+            dist/github-snake.svg?color_snake=#9a081d&color_dots=#e8e8ee,#b4b4c0,#5a5a66,#9a081d,#d70c2a
+            dist/github-snake-dark.svg?color_snake=#d70c2a&color_dots=#111115,#22222a,#3c3c46,#690b1c,#a80b21
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4

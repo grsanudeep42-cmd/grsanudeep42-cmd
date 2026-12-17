@@ -1,65 +1,91 @@
 <div align="center">
 
-<img src="./banner_final.gif" width="100%" alt="Banner" />
+<img src="./banner.gif" width="100%" alt="Gedela R S Anudeep — Vigilant Knight Banner" />
+
+<br><br>
+
+<img src="./assets/hero-crest.svg" width="100%" alt="Gedela R S Anudeep — In Umbra et Ferro" />
 
 <br>
 
-```
-▄▀█ █▄░█ █░█ █▀▄ █▀▀ █▀▀ █▀█   █▀▀ █▀█ █▀
-█▀█ █░▀█ █▄█ █▄▀ ██▄ ██▄ █▀▀   █▄█ █▀▄ ▄█
-```
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&pause=1100&color=D70C2A&center=true&vCenter=true&width=640&lines=In+Umbra+et+Ferro+%E2%80%94+Building+systems+that+think%2C+learn%2C+remember.;AI+Systems+Architect+%7C+Cyber+Security+%7C+Full-Stack+Engineer;Currently+forging+Synapse+%E2%80%94+an+actual+thinking+system.;Forging+AI+architectures%2C+kernels+%26+security+systems.)](https://git.io/typing-svg)
 
-**`grsanudeep42-cmd`** — AI Systems Builder · Full-Stack Engineer · Freelancer
+<br>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Building+AI+that+thinks%2C+learns%2C+remembers.;FastAPI+%7C+React+%7C+Flutter+%7C+Python+%7C+MongoDB;Turning+complex+systems+into+clean+products.;Currently+building+Synapse+%E2%80%94+an+actual+thinking+system.;Available+for+freelance+on+Fiverr.)](https://git.io/typing-svg)
-
-<img src="https://komarev.com/ghpvc/?username=grsanudeep42-cmd&label=PROFILE+VIEWS&color=000000&style=flat-square&labelColor=000000" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=grsanudeep42-cmd&label=WATCHERS&color=9a081d&style=flat-square&labelColor=0a0a0c" alt="Profile Views" />
 
 </div>
 
----
+<br>
 
-## ░ ABOUT
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
+## ░ THE KNIGHT'S DOSSIER
 
 ```yaml
-name       : Anudeep GRS
-role       : AI Systems Builder / Full-Stack Engineer
-location   : Andhra Pradesh, India
-education  : B.Tech CS — Cyber Security @ GITAM University
-freelance  : Fiverr — AI-powered web apps
-status     : Building. Always.
+name       : Gedela R S Anudeep
+alias      : grsanudeep42-cmd
+order      : AI Systems Architect · Cyber Security · Full-Stack Engineer
+citadel    : Andhra Pradesh, India
+training   : B.Tech CS — Cyber Security @ GITAM University
+focus      : AI Architectures · Security · Full-Stack Systems
+creed      : In Umbra et Ferro (In Shadow and Steel)
+status     : Forging. Always.
 ```
 
 Currently engineering **Synapse** — an AI architecture with short/long-term memory, associative graph linking, and personality growth. Not a wrapper. An actual thinking system.
 
----
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
 
-## ░ STACK
+## ░ ORDERS & MEDALS
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-000?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-000?style=for-the-badge&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-000?style=for-the-badge&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-000?style=for-the-badge&logo=typescript&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-000?style=for-the-badge&logo=flutter&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-000?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-000?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-000?style=for-the-badge&logo=linux&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-000?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000?style=for-the-badge&logo=ollama&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-000?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Git](https://img.shields.io/badge/Git-000?style=for-the-badge&logo=git&logoColor=white)
+<img src="./assets/knight-medals.svg" width="100%" alt="Orders of Chivalry & Engineering Medals" />
 
 </div>
 
----
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
 
-## ░ PROJECTS
+## ░ THE ARMORY
 
-| Project | Description | Stack |
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-0a0a0d?style=for-the-badge&logo=python&logoColor=d70c2a)
+![FastAPI](https://img.shields.io/badge/FastAPI-0a0a0d?style=for-the-badge&logo=fastapi&logoColor=d70c2a)
+![C](https://img.shields.io/badge/C-0a0a0d?style=for-the-badge&logo=c&logoColor=d70c2a)
+![C++](https://img.shields.io/badge/C%2B%2B-0a0a0d?style=for-the-badge&logo=cplusplus&logoColor=d70c2a)
+![TypeScript](https://img.shields.io/badge/TypeScript-0a0a0d?style=for-the-badge&logo=typescript&logoColor=d70c2a)
+![Kotlin](https://img.shields.io/badge/Kotlin-0a0a0d?style=for-the-badge&logo=kotlin&logoColor=d70c2a)
+![React](https://img.shields.io/badge/React-0a0a0d?style=for-the-badge&logo=react&logoColor=d70c2a)
+![Next.js](https://img.shields.io/badge/Next.js-0a0a0d?style=for-the-badge&logo=nextdotjs&logoColor=d70c2a)
+![Node.js](https://img.shields.io/badge/Node.js-0a0a0d?style=for-the-badge&logo=nodedotjs&logoColor=d70c2a)
+![Flutter](https://img.shields.io/badge/Flutter-0a0a0d?style=for-the-badge&logo=flutter&logoColor=d70c2a)
+![Ollama](https://img.shields.io/badge/Ollama-0a0a0d?style=for-the-badge&logo=ollama&logoColor=d70c2a)
+![MongoDB](https://img.shields.io/badge/MongoDB-0a0a0d?style=for-the-badge&logo=mongodb&logoColor=d70c2a)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0a0a0d?style=for-the-badge&logo=postgresql&logoColor=d70c2a)
+![Docker](https://img.shields.io/badge/Docker-0a0a0d?style=for-the-badge&logo=docker&logoColor=d70c2a)
+![Linux](https://img.shields.io/badge/Linux-0a0a0d?style=for-the-badge&logo=linux&logoColor=d70c2a)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-0a0a0d?style=for-the-badge&logo=kalilinux&logoColor=d70c2a)
+![Bash](https://img.shields.io/badge/Bash-0a0a0d?style=for-the-badge&logo=gnubash&logoColor=d70c2a)
+![Git](https://img.shields.io/badge/Git-0a0a0d?style=for-the-badge&logo=git&logoColor=d70c2a)
+![AWS](https://img.shields.io/badge/AWS-Cloud-0a0a0d?style=for-the-badge&labelColor=690b1c)
+
+</div>
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
+## ░ FORGED IN CODE
+
+| Citadel / Project | Chronicle | Forged With |
 |---|---|---|
 | **[Synapse](https://github.com/grsanudeep42-cmd)** | AI with persistent memory + associative graph + personality growth | `Python` `FastAPI` `MongoDB` `NetworkX` `Ollama` |
 | **[Orkestrai](https://github.com/grsanudeep42-cmd/Orkestrai)** | Autonomous multi-agent orchestration for hackathons | `Next.js` `FastAPI` `multi-LLM` |
@@ -69,38 +95,42 @@ Currently engineering **Synapse** — an AI architecture with short/long-term me
 | **[ExplainMyCode](https://github.com/grsanudeep42-cmd/explainmycode)** | AI-powered code explanation tool | `Python` |
 ---
 
-## ░ TROPHIES
+## ░ TROPHIES & HONORS
 
 <div align="center">
 
-<img src="./trophies.svg" alt="GitHub Trophies" />
+<img src="./trophies.svg" alt="GitHub Trophies — Knight Monochrome & Crimson Edition" />
 
 </div>
 
----
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
 
-## ░ CERTIFICATES
+## ░ CREDENTIALS
 
 <div align="center">
 
 <a href="https://www.credly.com/badges/19eace9e-f410-471e-af21-67118e4e159c/public_url" target="_blank">
-  <img src="https://images.credly.com/size/340x340/images/e0644ccc-dd87-4e27-82e4-0facf461cd1f/AI_20Fundamentals_20Foundations_20for_20Understanding_20AI.png" alt="AI Fundamentals: Foundations for Understanding AI — IBM SkillsBuild" width="150" />
+  <img src="https://images.credly.com/size/340x340/images/e0644ccc-dd87-4e27-82e4-0facf461cd1f/AI_20Fundamentals_20Foundations_20for_20Understanding_20AI.png" alt="AI Fundamentals: Foundations for Understanding AI — IBM SkillsBuild" width="145" />
 </a>
 
 **AI Fundamentals: Foundations for Understanding AI**  
-*Issued by IBM SkillsBuild · [View on Credly](https://www.credly.com/badges/19eace9e-f410-471e-af21-67118e4e159c/public_url)*
+*Issued by IBM SkillsBuild · [Verify Seal on Credly](https://www.credly.com/badges/19eace9e-f410-471e-af21-67118e4e159c/public_url)*
 
 </div>
 
----
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
 
-## ░ STATS
+## ░ BATTLE TELEMETRY
 
 <div align="center">
 
 ![GitHub Stats](https://github-readme-stats.anuraghazra1.vercel.app/api?username=grsanudeep42-cmd&show_icons=true&theme=dark&bg_color=000000&border_color=333&icon_color=ffffff&title_color=ffffff&text_color=aaaaaa&hide_border=false)
 
-![Streak](https://streak-stats.demolab.com?user=grsanudeep42-cmd&theme=dark&background=000000&border=333333&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=ffffff&currStreakNum=ffffff&sideNums=aaaaaa&dates=555555)
+![Streak](https://streak-stats.demolab.com?user=grsanudeep42-cmd&background=09090b&border=9a081d&stroke=26262e&ring=d70c2a&fire=d70c2a&currStreakLabel=ffffff&sideLabels=d4d4dc&currStreakNum=ffffff&sideNums=b8b8c2&dates=6e6e78)
 
 ![Top Languages](https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=grsanudeep42-cmd&layout=compact&theme=dark&bg_color=000000&border_color=333&title_color=ffffff&text_color=aaaaaa&langs_count=10)
 
@@ -110,13 +140,15 @@ Currently engineering **Synapse** — an AI architecture with short/long-term me
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=grsanudeep42-cmd&bg_color=000000&color=ffffff&line=ffffff&point=555555&area_color=333333&area=true&hide_border=false&custom_title=CONTRIBUTION%20ACTIVITY)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=grsanudeep42-cmd&bg_color=09090b&color=d4d4dc&line=d70c2a&point=ffffff&area_color=690b1c&area=true&hide_border=true&custom_title=CHRONICLES%20%E2%80%94%20CONTRIBUTION%20ACTIVITY)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 </div>
 
----
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
 
-## ░ SNAKE
+## ░ THE CRIMSON SERPENT
 
 <div align="center">
 
@@ -128,33 +160,28 @@ Currently engineering **Synapse** — an AI architecture with short/long-term me
 
 </div>
 
----
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
 
-## ░ CONNECT
+## ░ PARLEY
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/grsanudeep42@gmail.com-000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:grsanudeep42@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/grsanudeep42-cmd)
-[![Fiverr](https://img.shields.io/badge/Fiverr-000?style=for-the-badge&logo=fiverr&logoColor=white)](https://fiverr.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
+[![Email](https://img.shields.io/badge/grsanudeep42@gmail.com-0a0a0d?style=for-the-badge&logo=gmail&logoColor=d70c2a)](mailto:grsanudeep42@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-0a0a0d?style=for-the-badge&logo=github&logoColor=d70c2a)](https://github.com/grsanudeep42-cmd)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a0a0d?style=for-the-badge&labelColor=690b1c)](https://www.linkedin.com/in/anudeep-gedela/)
 
 </div>
 
----
+<br>
 
 <div align="center">
 
-```
-╔══════════════════════════════════════════════════════════════════╗
-║                                                                  ║
-║   "The sword has to be more than a simple weapon;                ║
-║    it has to be an answer to life's questions."                   ║
-║                                          — Miyamoto Musashi      ║
-║                                                                  ║
-╚══════════════════════════════════════════════════════════════════╝
-```
+<img src="./assets/oath.svg" width="100%" alt="Codex Ferrum — The armor shields the body; the oath governs the blade. In shadow and steel, craft is the only crown." />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=80&section=footer" width="100%" />
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:9a081d,100:09090b&height=90&section=footer" width="100%" alt="" />
 
 </div>

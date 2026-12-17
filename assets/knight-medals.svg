@@ -1,0 +1,90 @@
+<svg width="860" height="282" viewBox="0 0 860 282" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="medal-aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d70c2a" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#690b1c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="858" height="280" rx="10" fill="#08080a" stroke="#26262e" stroke-width="1"/>
+
+  <!-- Header Row -->
+  <polygon points="24,22 29,17 34,22 29,27" fill="#d70c2a"/>
+  <text x="42" y="26" fill="#e4e4ea" font-family="DejaVu Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" letter-spacing="0.8">ORDERS OF CHIVALRY &amp; ENGINEERING MEDALS</text>
+  <text x="836" y="26" text-anchor="end" fill="#7a7a86" font-family="DejaVu Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" letter-spacing="0.6">HERALDIC DISTINCTIONS // VERIFIED REPOS</text>
+  <line x1="20" y1="36" x2="840" y2="36" stroke="#1c1c24" stroke-width="1"/>
+
+  <!-- MEDAL 1 (Top-Left): Order of the Crimson Seal (Templar Cross Pattee) -->
+  <g transform="translate(20, 48)">
+    <rect width="402" height="104" rx="8" fill="#0b0b0f" stroke="#26262e" stroke-width="1"/>
+    <path d="M0 12V0H12" stroke="#d70c2a" stroke-width="1.6"/>
+    <circle cx="52" cy="60" r="35" fill="url(#medal-aura)"/>
+    <rect x="39" y="5" width="26" height="23" fill="#18181f" stroke="#363640" stroke-width="0.8"/>
+    <rect x="47" y="5" width="10" height="23" fill="#9a081d"/>
+    <rect x="36" y="27" width="32" height="5" rx="1.5" fill="#d4d4dc" stroke="#08080a" stroke-width="0.6"/>
+    <circle cx="52" cy="61" r="28" fill="#111116" stroke="#d4d4dc" stroke-width="2"/>
+    <circle cx="52" cy="61" r="23" fill="#08080a" stroke="#690b1c" stroke-width="1"/>
+    <path d="M46 43 H58 L55 56 L68 53 V65 L55 62 L58 79 H46 L49 62 L36 65 V53 L49 56 Z" fill="#d70c2a" stroke="#e4e4ea" stroke-width="1"/>
+    <circle cx="52" cy="61" r="3.5" fill="#08080a" stroke="#ffffff" stroke-width="1"/>
+    <text x="98" y="28" fill="#d70c2a" font-family="DejaVu Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" letter-spacing="0.8">TIER I  ·  CROSS PATTÉE</text>
+    <text x="98" y="49" fill="#ffffff" font-family="DejaVu Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="bold">ORDER OF THE CRIMSON SEAL</text>
+    <text x="98" y="68" fill="#b4b4c0" font-family="DejaVu Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5">AI &amp; Cognitive Architecture</text>
+    <text x="98" y="87" fill="#7c7c88" font-family="DejaVu Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="10">Synapse · Orkestrai · DealMind · TriageGuard</text>
+  </g>
+
+  <!-- MEDAL 2 (Top-Right): Order of the Blade (Cross of Santiago) -->
+  <g transform="translate(438, 48)">
+    <rect width="402" height="104" rx="8" fill="#0b0b0f" stroke="#26262e" stroke-width="1"/>
+    <path d="M402 12V0H390" stroke="#d70c2a" stroke-width="1.6"/>
+    <circle cx="52" cy="60" r="35" fill="url(#medal-aura)"/>
+    <rect x="39" y="5" width="26" height="23" fill="#26080f" stroke="#690b1c" stroke-width="0.8"/>
+    <rect x="49" y="5" width="6" height="23" fill="#e4e4ea"/>
+    <rect x="36" y="27" width="32" height="5" rx="1.5" fill="#d4d4dc" stroke="#08080a" stroke-width="0.6"/>
+    <polygon points="52,32 72,40 81,61 72,81 52,89 32,81 23,61 32,40" fill="#111116" stroke="#d4d4dc" stroke-width="1.8"/>
+    <polygon points="52,37 68,44 75,61 68,77 52,84 36,77 29,61 36,44" fill="#08080a" stroke="#690b1c" stroke-width="1"/>
+    <path d="M52 41 L56 47 L54 54 L64 54 L67 57 L64 60 L54 60 L55 77 L52 81 L49 77 L50 60 L40 60 L37 57 L40 54 L50 54 L48 47 Z" fill="#d70c2a" stroke="#e4e4ea" stroke-width="1"/>
+    <text x="98" y="28" fill="#d70c2a" font-family="DejaVu Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" letter-spacing="0.8">TIER I  ·  CROSS OF SANTIAGO</text>
+    <text x="98" y="49" fill="#ffffff" font-family="DejaVu Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="bold">ORDER OF THE BLADE</text>
+    <text x="98" y="68" fill="#b4b4c0" font-family="DejaVu Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5">Cyber Security &amp; Attestation</text>
+    <text x="98" y="87" fill="#7c7c88" font-family="DejaVu Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="10">B.Tech CS (Sec) · TPM-Attest · LinkShield</text>
+  </g>
+
+  <!-- MEDAL 3 (Bottom-Left): Order of the Iron Crown (Maltese Star) -->
+  <g transform="translate(20, 164)">
+    <rect width="402" height="104" rx="8" fill="#0b0b0f" stroke="#26262e" stroke-width="1"/>
+    <path d="M0 92V104H12" stroke="#9a081d" stroke-width="1.6"/>
+    <circle cx="52" cy="60" r="35" fill="url(#medal-aura)"/>
+    <rect x="39" y="5" width="26" height="23" fill="#14141a" stroke="#363640" stroke-width="0.8"/>
+    <rect x="43" y="5" width="4" height="23" fill="#d70c2a"/>
+    <rect x="57" y="5" width="4" height="23" fill="#d70c2a"/>
+    <rect x="36" y="27" width="32" height="5" rx="1.5" fill="#d4d4dc" stroke="#08080a" stroke-width="0.6"/>
+    <circle cx="52" cy="61" r="28" fill="#111116" stroke="#d4d4dc" stroke-width="2"/>
+    <circle cx="52" cy="61" r="23" fill="#08080a" stroke="#690b1c" stroke-width="1"/>
+    <path d="M44 43 L52 48 L60 43 L55 58 L70 53 L65 61 L70 69 L55 64 L60 79 L52 74 L44 79 L49 64 L34 69 L39 61 L34 53 L49 58 Z" fill="#d4d4dc" stroke="#08080a" stroke-width="0.9"/>
+    <circle cx="52" cy="61" r="5" fill="#d70c2a" stroke="#ffffff" stroke-width="1"/>
+    <text x="98" y="28" fill="#d70c2a" font-family="DejaVu Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" letter-spacing="0.8">TIER II  ·  MALTESE STAR</text>
+    <text x="98" y="49" fill="#ffffff" font-family="DejaVu Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="bold">ORDER OF THE IRON CROWN</text>
+    <text x="98" y="68" fill="#b4b4c0" font-family="DejaVu Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5">OS Kernels &amp; Low-Level Forge</text>
+    <text x="98" y="87" fill="#7c7c88" font-family="DejaVu Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="10">Kronos (Browser OS) · StyxOS (C) · Aegis (C++)</text>
+  </g>
+
+  <!-- MEDAL 4 (Bottom-Right): Vanguard of the Code (Sovereign Shield) -->
+  <g transform="translate(438, 164)">
+    <rect width="402" height="104" rx="8" fill="#0b0b0f" stroke="#26262e" stroke-width="1"/>
+    <path d="M402 92V104H390" stroke="#9a081d" stroke-width="1.6"/>
+    <circle cx="52" cy="60" r="35" fill="url(#medal-aura)"/>
+    <rect x="39" y="5" width="26" height="23" fill="#9a081d" stroke="#5a1420" stroke-width="0.8"/>
+    <rect x="49" y="5" width="6" height="23" fill="#101014"/>
+    <rect x="36" y="27" width="32" height="5" rx="1.5" fill="#d4d4dc" stroke="#08080a" stroke-width="0.6"/>
+    <circle cx="52" cy="61" r="28" fill="#111116" stroke="#d4d4dc" stroke-width="2"/>
+    <circle cx="52" cy="61" r="23" fill="#08080a" stroke="#9a081d" stroke-width="1.1" stroke-dasharray="3 2"/>
+    <path d="M39 46 H65 V61 C65 71 52 79 52 79 C52 79 39 71 39 61 Z" fill="#181820" stroke="#e4e4ea" stroke-width="1.4"/>
+    <path d="M52 46 H65 V61 C65 71 52 79 52 79 Z" fill="#b80d25"/>
+    <path d="M42 63 L52 54 L62 63 L62 67 L52 58 L42 67 Z" fill="#ffffff"/>
+    <text x="98" y="28" fill="#d70c2a" font-family="DejaVu Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="bold" letter-spacing="0.8">HONOR  ·  SOVEREIGN SHIELD</text>
+    <text x="98" y="49" fill="#ffffff" font-family="DejaVu Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="bold">VANGUARD OF THE CODE</text>
+    <text x="98" y="68" fill="#b4b4c0" font-family="DejaVu Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5">Shipped Craft &amp; Credentials</text>
+    <text x="98" y="87" fill="#7c7c88" font-family="DejaVu Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="10">31 Public Repos · 330+ Commits · IBM AI</text>
+  </g>
+</svg>

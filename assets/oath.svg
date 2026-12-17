@@ -1,0 +1,36 @@
+<svg width="860" height="134" viewBox="0 0 860 134" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="oath-glow" cx="12%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#9a081d" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#08080a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Base Obsidian Card -->
+  <rect x="1" y="1" width="858" height="132" rx="8" fill="#08080a" stroke="#26262e" stroke-width="1"/>
+  <rect x="2" y="2" width="856" height="130" rx="7" fill="url(#oath-glow)"/>
+
+  <!-- Left Crimson Mantle Accent -->
+  <rect x="1" y="1" width="5" height="132" rx="2" fill="#d70c2a"/>
+
+  <!-- Watermark Crossed Blades on Right -->
+  <g transform="translate(792, 67)" opacity="0.22">
+    <path d="M-24 -24 L24 24 M24 -24 L-24 24" stroke="#d70c2a" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M-18 10 L-10 18 M18 10 L10 18" stroke="#d4d4dc" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="8" stroke="#d4d4dc" stroke-width="1.4"/>
+  </g>
+
+  <!-- Corner Brackets -->
+  <path d="M846 1H859V14" stroke="#d70c2a" stroke-width="1.6"/>
+  <path d="M846 133H859V120" stroke="#9a081d" stroke-width="1.6"/>
+
+  <!-- Quote Text -->
+  <text x="430" y="46" text-anchor="middle" fill="#f4f4f8" font-family="DejaVu Serif, Georgia, Times New Roman, serif" font-style="italic" font-size="17" letter-spacing="0.2">&#x201C;The armor shields the body; the oath governs the blade.</text>
+  <text x="430" y="74" text-anchor="middle" fill="#f4f4f8" font-family="DejaVu Serif, Georgia, Times New Roman, serif" font-style="italic" font-size="17" letter-spacing="0.2">In shadow and steel, craft is the only crown.&#x201D;</text>
+
+  <line x1="230" y1="92" x2="630" y2="92" stroke="#3b121b" stroke-width="1"/>
+  <polygon points="218,92 222,88 226,92 222,96" fill="#d70c2a"/>
+  <polygon points="634,92 638,88 642,92 638,96" fill="#d70c2a"/>
+
+  <text x="430" y="114" text-anchor="middle" fill="#b8b8c4" font-family="DejaVu Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="bold" letter-spacing="0.9">CODEX FERRUM  ·  IN UMBRA ET FERRO  ·  GEDELA R S ANUDEEP</text>
+</svg>
