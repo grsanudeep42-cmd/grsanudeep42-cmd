@@ -8,10 +8,6 @@
 
 <br>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&pause=1100&color=D70C2A&center=true&vCenter=true&width=640&lines=In+Umbra+et+Ferro+%E2%80%94+Building+systems+that+think%2C+learn%2C+remember.;AI+Systems+Architect+%7C+Cyber+Security+%7C+Full-Stack+Engineer;Currently+forging+Synapse+%E2%80%94+an+actual+thinking+system.;Forging+AI+architectures%2C+kernels+%26+security+systems.)](https://git.io/typing-svg)
-
-<br>
-
 <img src="https://komarev.com/ghpvc/?username=grsanudeep42-cmd&label=WATCHERS&color=9a081d&style=flat-square&labelColor=0a0a0c" alt="Profile Views" />
 
 </div>
